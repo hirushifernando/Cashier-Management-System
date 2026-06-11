@@ -1,0 +1,2 @@
+35
+[O, X][O, X, X][O, X, X, X, X][h, d, p, null, null, null, null, null, null, null]
